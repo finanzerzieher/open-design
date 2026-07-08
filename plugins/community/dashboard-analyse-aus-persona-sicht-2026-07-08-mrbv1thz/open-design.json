@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "dashboard-analyse-aus-persona-sicht-2026-07-08-mrbv1thz",
+  "title": "Dashboard-Analyse aus Persona-Sicht — 2026-07-08",
+  "version": "0.1.0",
+  "description": "Auftrag: „Das Dashboard gefällt mir noch nicht.\" Multi-Persona-Review der In-App-**Übersicht** (`cockpit-celestial.html`, 952 Z.), mit Seitenblick auf die Wochenkalender-Ansicht (`plan.html`), die der angehängte Screensh",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
